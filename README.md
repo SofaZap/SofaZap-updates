@@ -1,2 +1,2 @@
 # SofaZap-updates
-Updates for SoaZap App
+Updates for SofaZap App
