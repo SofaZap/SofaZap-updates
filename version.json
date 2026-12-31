@@ -1,0 +1,23 @@
+{
+ "code": 14,
+ "name": "0.9.5",
+ "size": 2899752,
+ "sha256": "6f8ca21febc69e95df353aaf772ef5caf602377d42d5c88e16cd2b7823fd2110",
+ "news": {
+  "de": [
+   "Updates direkt aus der App, unter Optionen"
+  ],
+  "en": [
+   "Updates right from the app, under Options"
+  ],
+  "fr": [
+   "Mises à jour directement dans l’appli, sous Options"
+  ],
+  "it": [
+   "Aggiornamenti direttamente dall’app, in Opzioni"
+  ],
+  "tr": [
+   "Güncellemeler doğrudan uygulamada, Seçenekler altında"
+  ]
+ }
+}
