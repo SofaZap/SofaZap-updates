@@ -1,23 +1,38 @@
 {
- "code": 14,
- "name": "0.9.5",
- "size": 2899752,
- "sha256": "6f8ca21febc69e95df353aaf772ef5caf602377d42d5c88e16cd2b7823fd2110",
+ "code": 15,
+ "name": "0.9.6",
+ "size": 2916150,
+ "sha256": "e0fb6b3ab6c1c22c895ab9e07882a78bf13b3d4403121d42860aa7862b4485f9",
  "news": {
   "de": [
-   "Updates direkt aus der App, unter Optionen"
+   "Hoch und runter erreichen immer die nächste Zeile, auch bei Ton und Untertitel",
+   "Knopf „Nächste Folge“ im Player",
+   "Einblendung zur nächsten Folge kurz vor dem Ende",
+   "Kürzere Folgentitel ohne doppelten Seriennamen"
   ],
   "en": [
-   "Updates right from the app, under Options"
+   "Up and down always reach the next row, also in audio and subtitles",
+   "“Next episode” button in the player",
+   "Next episode prompt shortly before the end",
+   "Shorter episode titles without the repeated series name"
   ],
   "fr": [
-   "Mises à jour directement dans l’appli, sous Options"
+   "Haut et bas atteignent toujours la ligne suivante, aussi pour l’audio et les sous-titres",
+   "Bouton « Épisode suivant » dans le lecteur",
+   "Proposition de l’épisode suivant peu avant la fin",
+   "Titres d’épisodes plus courts, sans répéter le nom de la série"
   ],
   "it": [
-   "Aggiornamenti direttamente dall’app, in Opzioni"
+   "Su e giù raggiungono sempre la riga successiva, anche in audio e sottotitoli",
+   "Pulsante “Episodio successivo” nel player",
+   "Proposta dell’episodio successivo poco prima della fine",
+   "Titoli degli episodi più brevi, senza ripetere il nome della serie"
   ],
   "tr": [
-   "Güncellemeler doğrudan uygulamada, Seçenekler altında"
+   "Yukarı ve aşağı tuşları artık hep bir sonraki satıra gider, ses ve altyazıda da",
+   "Oynatıcıda “Sonraki bölüm” düğmesi",
+   "Bitişe az kala sonraki bölüm önerisi",
+   "Dizi adını tekrarlamayan daha kısa bölüm adları"
   ]
  }
 }
