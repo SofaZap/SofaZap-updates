@@ -1,38 +1,33 @@
 {
- "code": 15,
- "name": "0.9.6",
- "size": 2916150,
- "sha256": "e0fb6b3ab6c1c22c895ab9e07882a78bf13b3d4403121d42860aa7862b4485f9",
+ "code": 16,
+ "name": "0.9.7",
+ "size": 2916155,
+ "sha256": "d296255f956b66f9b3732317292aed39498447991bd3b3a1283e8a2a0790870a",
  "news": {
   "de": [
-   "Hoch und runter erreichen immer die nächste Zeile, auch bei Ton und Untertitel",
-   "Knopf „Nächste Folge“ im Player",
-   "Einblendung zur nächsten Folge kurz vor dem Ende",
-   "Kürzere Folgentitel ohne doppelten Seriennamen"
+   "Zeitleiste im Player: mit Hoch auswählen, mit links und rechts springen",
+   "Gedrückt halten spult schneller",
+   "Hinweis, bevor sich die App beim Update schließt"
   ],
   "en": [
-   "Up and down always reach the next row, also in audio and subtitles",
-   "“Next episode” button in the player",
-   "Next episode prompt shortly before the end",
-   "Shorter episode titles without the repeated series name"
+   "Timeline in the player: press up to select it, left and right to jump",
+   "Hold the button to move faster",
+   "Notice before the app closes for an update"
   ],
   "fr": [
-   "Haut et bas atteignent toujours la ligne suivante, aussi pour l’audio et les sous-titres",
-   "Bouton « Épisode suivant » dans le lecteur",
-   "Proposition de l’épisode suivant peu avant la fin",
-   "Titres d’épisodes plus courts, sans répéter le nom de la série"
+   "Barre de lecture : haut pour la sélectionner, gauche et droite pour avancer ou reculer",
+   "Maintenir la touche pour aller plus vite",
+   "Avertissement avant que l’appli se ferme pour une mise à jour"
   ],
   "it": [
-   "Su e giù raggiungono sempre la riga successiva, anche in audio e sottotitoli",
-   "Pulsante “Episodio successivo” nel player",
-   "Proposta dell’episodio successivo poco prima della fine",
-   "Titoli degli episodi più brevi, senza ripetere il nome della serie"
+   "Barra temporale nel player: su per selezionarla, sinistra e destra per spostarti",
+   "Tieni premuto per andare più veloce",
+   "Avviso prima che l’app si chiuda per un aggiornamento"
   ],
   "tr": [
-   "Yukarı ve aşağı tuşları artık hep bir sonraki satıra gider, ses ve altyazıda da",
-   "Oynatıcıda “Sonraki bölüm” düğmesi",
-   "Bitişe az kala sonraki bölüm önerisi",
-   "Dizi adını tekrarlamayan daha kısa bölüm adları"
+   "Oynatıcıda zaman çubuğu: yukarı ile seç, sol ve sağ ile atla",
+   "Basılı tutunca daha hızlı ilerler",
+   "Güncelleme için uygulama kapanmadan önce bilgi"
   ]
  }
 }
