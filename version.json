@@ -1,33 +1,33 @@
 {
- "code": 16,
- "name": "0.9.7",
- "size": 2916155,
- "sha256": "d296255f956b66f9b3732317292aed39498447991bd3b3a1283e8a2a0790870a",
+ "code": 17,
+ "name": "0.9.8",
+ "size": 2957956,
+ "sha256": "c2c02b59bcb93cbaf5ebef3439dbff70e096756fdc65ede4d2b34c18dd93941d",
  "news": {
   "de": [
-   "Zeitleiste im Player: mit Hoch auswählen, mit links und rechts springen",
-   "Gedrückt halten spult schneller",
-   "Hinweis, bevor sich die App beim Update schließt"
+   "Mehrere URLs in einer Liste: Fällt eine aus, nimmt SofaZap von selbst die nächste",
+   "Getrennte Listen zusammenlegen, Gesehenes und Merkliste bleiben erhalten",
+   "Versionsverlauf auf der Info-Seite"
   ],
   "en": [
-   "Timeline in the player: press up to select it, left and right to jump",
-   "Hold the button to move faster",
-   "Notice before the app closes for an update"
+   "Several URLs in one list: if one fails, SofaZap uses the next by itself",
+   "Merge separate lists, keeping watched titles and watchlist",
+   "Version history on the About page"
   ],
   "fr": [
-   "Barre de lecture : haut pour la sélectionner, gauche et droite pour avancer ou reculer",
-   "Maintenir la touche pour aller plus vite",
-   "Avertissement avant que l’appli se ferme pour une mise à jour"
+   "Plusieurs URL dans une liste : si l’une tombe, SofaZap passe à la suivante",
+   "Fusionner des listes en gardant les titres vus et « Ma liste »",
+   "Historique des versions sur la page À propos"
   ],
   "it": [
-   "Barra temporale nel player: su per selezionarla, sinistra e destra per spostarti",
-   "Tieni premuto per andare più veloce",
-   "Avviso prima che l’app si chiuda per un aggiornamento"
+   "Più URL in una lista: se una non va, SofaZap usa la successiva",
+   "Unire liste separate mantenendo i titoli visti e “La mia lista”",
+   "Cronologia delle versioni nella pagina Informazioni"
   ],
   "tr": [
-   "Oynatıcıda zaman çubuğu: yukarı ile seç, sol ve sağ ile atla",
-   "Basılı tutunca daha hızlı ilerler",
-   "Güncelleme için uygulama kapanmadan önce bilgi"
+   "Bir listede birden çok URL: biri çalışmazsa SofaZap sonrakine geçer",
+   "Ayrı listeleri birleştir, izlenenler ve izleme listesi kalır",
+   "Hakkında sayfasında sürüm geçmişi"
   ]
  }
 }
